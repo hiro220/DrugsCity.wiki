@@ -3,6 +3,8 @@
 
 基本的な記述方法は[Markdown記法 サンプル集(Qiita)](https://qiita.com/tbpgr/items/989c6badefff69377da7)を参考に。
 
+*ReKからの流用なので、画像付きで確認したい場合は[こちら](https://github.com/hiro220/ReK/wiki/Wiki%E3%81%AE%E4%BD%9C%E6%88%90)*
+
 ## 編集方法
 右上の`Edit`ボタンを押す。
 
